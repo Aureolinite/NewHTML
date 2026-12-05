@@ -322,13 +322,14 @@ textarea {
 }
 
 .portrait-frame{
-  height:430px;
+  height:330px;
   width:330px;
   max-width:100%;
+  aspect-ratio: 1 / 1;
   margin:auto;
   position:relative;
   z-index:1;
-  border-radius:170px 170px 24px 24px;
+  border-radius:50%;
   overflow:hidden;
   background:#29344a;
   border:8px solid rgba(255,255,255,.08)
@@ -342,6 +343,9 @@ textarea {
 
 .orbit{
   position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
   border:1px solid rgba(158,175,255,.3);
   border-radius:50%;
   z-index:0
@@ -349,15 +353,12 @@ textarea {
 
 .orbit-one{
   width:420px;
-  height:420px;
-  top:5px;
-  left:-45px
+  height:420px
 }
+
 .orbit-two{
   width:490px;
-  height:490px;
-  top:-30px;
-  left:-80px
+  height:490px
 }
 
 /* Main sections */
@@ -851,7 +852,7 @@ footer {
 
   .portrait-frame {
     width: 270px;
-    height: 340px;
+    height: 270px;
   }
   
   .orbit {
